@@ -1,6 +1,6 @@
 {
- "build": "25ebb8925ae4",
- "count": 669,
+ "build": "8fc34afea5e0",
+ "count": 672,
  "resources": [
   {
    "name": "TBG conservation grants database",
@@ -5600,6 +5600,61 @@
    "tbg": false,
    "new": true,
    "added_on": "2026-10-27",
+   "access_url": "",
+   "access_label": ""
+  },
+  {
+   "name": "Lotek",
+   "url": "https://www.lotek.com/",
+   "description": "Maker of satellite, radio, acoustic and archival tracking systems for fish and wildlife research, from GPS collars to radio tags, receivers and hydrophones, with products grouped by avian, terrestrial, marine and freshwater use",
+   "use_note": "Tell it your species and location in the project form to get a tracking system recommendation",
+   "category": "Conservation technology and field equipment",
+   "category_slug": "conservation-technology-and-field-equipment",
+   "category_url": "https://conservationportal.org/conservation-technology-and-field-equipment/",
+   "group": "Recording and data",
+   "tags": [
+    "Equipment"
+   ],
+   "tbg": false,
+   "new": true,
+   "added_on": "2026-12-07",
+   "access_url": "",
+   "access_label": ""
+  },
+  {
+   "name": "Wildlife Computers",
+   "url": "https://wildlifecomputers.com/",
+   "description": "Maker of satellite tags and other telemetry and biologging instruments, with tag types for animals such as turtles, sharks, penguins, seals and whales, and a data portal for managing tags and data",
+   "use_note": "Browse its tags by animal group to find one that suits your species, then contact its technical sales team",
+   "category": "Conservation technology and field equipment",
+   "category_slug": "conservation-technology-and-field-equipment",
+   "category_url": "https://conservationportal.org/conservation-technology-and-field-equipment/",
+   "group": "Recording and data",
+   "tags": [
+    "Equipment"
+   ],
+   "tbg": false,
+   "new": true,
+   "added_on": "2026-12-07",
+   "access_url": "",
+   "access_label": ""
+  },
+  {
+   "name": "NHBS",
+   "url": "https://www.nhbs.com/",
+   "description": "UK retailer of wildlife survey and monitoring equipment, practical conservation equipment, field guides and academic books, with bat detectors, nest boxes and camera traps",
+   "use_note": "Compare bat detectors, camera traps and nest boxes here when you equip a survey, and pair them with its field guides",
+   "category": "Conservation technology and field equipment",
+   "category_slug": "conservation-technology-and-field-equipment",
+   "category_url": "https://conservationportal.org/conservation-technology-and-field-equipment/",
+   "group": "Recording and data",
+   "tags": [
+    "Equipment",
+    "UK"
+   ],
+   "tbg": false,
+   "new": true,
+   "added_on": "2026-12-07",
    "access_url": "",
    "access_label": ""
   },
