@@ -1,6 +1,6 @@
 {
- "build": "8fc34afea5e0",
- "count": 672,
+ "build": "c93aa313a6f0",
+ "count": 673,
  "resources": [
   {
    "name": "TBG conservation grants database",
@@ -4870,6 +4870,25 @@
    "tbg": false,
    "new": true,
    "added_on": "2026-11-11",
+   "access_url": "",
+   "access_label": ""
+  },
+  {
+   "name": "Blue Corridors",
+   "url": "https://bluecorridors.org/",
+   "description": "Interactive map from a WWF-hosted collaboration of marine mammal scientists that shows whale satellite tracks, migration corridors and ranges across ocean basins worldwide, with layers for human threats, protected areas and conservation priorities",
+   "use_note": "Check a whale migration route against threats and protected areas on the map, and ask its governance group before reusing the data",
+   "category": "Spatial data and mapping",
+   "category_slug": "spatial-data-and-mapping",
+   "category_url": "https://conservationportal.org/spatial-data-and-mapping/",
+   "group": "Recording and data",
+   "tags": [
+    "Data",
+    "Global"
+   ],
+   "tbg": false,
+   "new": true,
+   "added_on": "2026-12-19",
    "access_url": "",
    "access_label": ""
   },
