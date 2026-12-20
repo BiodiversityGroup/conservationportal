@@ -1,6 +1,6 @@
 {
- "build": "c93aa313a6f0",
- "count": 673,
+ "build": "c29462f61c8d",
+ "count": 674,
  "resources": [
   {
    "name": "TBG conservation grants database",
@@ -3484,6 +3484,25 @@
    "tbg": false,
    "new": false,
    "added_on": "2026-08-25",
+   "access_url": "",
+   "access_label": ""
+  },
+  {
+   "name": "iSeahorse",
+   "url": "https://projectseahorse.org/iseahorse/",
+   "description": "Global community science project of Project Seahorse, run by the University of British Columbia and the Zoological Society of London, that collects wild seahorse sightings through an iNaturalist project to learn about seahorse habitats, behavior and threats",
+   "use_note": "Photograph a wild seahorse and add it to the iNaturalist project, choosing the location-sharing option it asks for when you join",
+   "category": "Citizen science recording projects",
+   "category_slug": "citizen-science-recording-projects",
+   "category_url": "https://conservationportal.org/citizen-science-recording-projects/",
+   "group": "Recording and data",
+   "tags": [
+    "Recording project",
+    "Global"
+   ],
+   "tbg": false,
+   "new": true,
+   "added_on": "2026-12-20",
    "access_url": "",
    "access_label": ""
   },
